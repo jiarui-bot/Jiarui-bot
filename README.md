@@ -1,6 +1,6 @@
 # 🧊 jiarui-bot
 
-![March 7th at a computational chemistry workbench](banner.jpg)
+![March 7th at a computational chemistry workbench](banner.png)
 
 Automation account maintained by [Jiarui Wang](https://github.com/JiaruiUNSW). It keeps automated repository activity separate from Jiarui’s personal GitHub account.
 
